@@ -1,10 +1,5 @@
 # PS1《陸行鳥不可思議迷宮2》繁體／簡體中文漢化補丁 (v1.0)
 
-![Platform](https://shields.io)
-![Game ID](https://shields.io)
-![Version](https://shields.io)
-![License](https://shields.io)
-
 > **⚠️ 免費分享與版權聲明 (Disclaimer)**
 > * 本漢化補丁由 **kaqhahk** 基於個人興趣免費製作與公開分享，**嚴禁任何形式的商業販售、轉賣、捆綁盈利或上傳至付費下載站**。
 > * 遊戲原始程式、美術與音樂版權均歸原開發商 **Square（現 Square Enix）** 所有。
@@ -57,7 +52,11 @@
 
 ## 📸 實機畫面預覽 (Screenshots)
 
-*(建議在此貼上繁體／簡體標題畫面與遊戲內對話截圖)*
+<img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-53-31" src="https://github.com/user-attachments/assets/60271a5b-c9cf-4f0b-8280-af61152c0b04" />
+<img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-53-16" src="https://github.com/user-attachments/assets/9f9a8d6b-c54b-46b5-bcb0-861445644bfd" />
+<img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-53-08" src="https://github.com/user-attachments/assets/a097a739-9061-4716-9f57-b1b5fa039dd4" />
+<img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-52-35" src="https://github.com/user-attachments/assets/4c3d26dc-c279-44ec-84bc-0d4bf405e4ac" />
+<img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-52-26" src="https://github.com/user-attachments/assets/6d1865bf-6d61-4e49-b02c-f31fca7a7a0a" />
 
 ---
 
