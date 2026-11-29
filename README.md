@@ -53,7 +53,7 @@
 ## 📸 實機畫面預覽 (Screenshots)
 
 <img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-52-26" src="https://github.com/user-attachments/assets/6d1865bf-6d61-4e49-b02c-f31fca7a7a0a" />
-<img width="1200" height="896" alt="title_concept_cn" src="https://github.com/user-attachments/assets/17937aa6-86f2-4a4f-a07d-358761b35749" />
+<img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-11-04-01" src="https://github.com/user-attachments/assets/c39bcfdb-61bb-47fc-aaae-87ce6c701d73" />
 <img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-52-35" src="https://github.com/user-attachments/assets/4c3d26dc-c279-44ec-84bc-0d4bf405e4ac" />
 <img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-53-31" src="https://github.com/user-attachments/assets/60271a5b-c9cf-4f0b-8280-af61152c0b04" />
 <img width="800" height="609" alt="チョコボの不思議なダンジョン２ (Disc 1) 2026-11-29-10-53-16" src="https://github.com/user-attachments/assets/9f9a8d6b-c54b-46b5-bcb0-861445644bfd" />
@@ -75,4 +75,4 @@
 ## 🙏 致謝與製作資訊
 
 * **漢化製作與美術調整：** kaqhahk
-* **特別感謝：** 感謝所有支持《陸行鳥不可思議迷宮2》與懷舊遊戲漢化社群的玩家。
+* **特別感謝：** 感謝所有支持《陸行鳥不可思議迷宮2》與懷舊遊戲玩家。
